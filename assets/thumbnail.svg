@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<body>
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0b1020"/>
+  <rect x="400" y="165" width="400" height="300" rx="40" fill="#087f68"/>
+  <text x="600" y="340" font-family="Arial" font-weight="bold" font-size="120" fill="white" text-anchor="middle">MV</text>
+  <text x="600" y="450" font-family="Arial" font-size="40" fill="#75e0c2" text-anchor="middle">Meetkumar Vaghasiya — Software Developer</text>
+</svg>
+</body>
+</html>
